@@ -1,3 +1,55 @@
+### Sites
+
+* http://aulasingles.myht.org/
+* http://aulaitaliano.myht.org/
+* http://aulasfrances.myht.org/
+* http://aulasalemao.myht.org/
+* http://livros.myht.org/
+* http://brasaoweb.myht.org/
+
+### Blogs
+
+* http://regrasdepronunciadaspalavrasitalianas.blogspot.com/
+* http://estudandoalinguafrancesa.blogspot.com/
+* http://gramaticafrancesaprimeirocurso.blogspot.com/
+* http://primeirasnocoesgramaticafrancesa.blogspot.com/
+* http://estudandolinguainglesa.blogspot.com/
+* http://estudandoalinguaitaliana.blogspot.com/
+* http://estudandoalinguaespanhola.blogspot.com/
+* http://estudandoalinguaalema.blogspot.com/
+* http://estudandoalingua-portuguesa.blogspot.com/
+* http://estudandoolatim.blogspot.com/
+* http://dicasdelivrosvirtuais.blogspot.com/
+* http://comolerbemerapido.blogspot.com/
+* http://computerlabinfo.blogspot.com.br/
+
+
+### Canais Youtube
+
+* Estudo de Línguas e Temas Diversos
+* http://www.youtube.com/user/ohse
+
+* https://www.youtube.com/user/estudandoespanhol
+* https://www.youtube.com/user/estudandoportugues
+* https://www.youtube.com/user/estudandofrances
+* https://www.youtube.com/user/estudandoalemao
+* https://www.youtube.com/user/estudolinguainglesa
+* https://www.youtube.com/user/estudandoitaliano
+* https://www.youtube.com/user/estudandolatim
+* https://www.youtube.com/user/dicaslivrosdigitais
+
+Facebook
+
+https://www.facebook.com/profile.php?id=100008995686349
+
+Pinterest
+
+http://br.pinterest.com/estudolinguas/
+
+
+
+
+
 Gramática Francesa - Primeiro Curso: Lição 06
 
 
@@ -157,14 +209,7 @@ idioma, langue, sprache, lingua
 
 -------------------------------------
 
-Sites
 
-http://aulasingles.myht.org/
-http://aulaitaliano.myht.org/
-http://aulasfrances.myht.org/
-http://aulasalemao.myht.org/
-http://livros.myht.org/
-http://brasaoweb.myht.org/
 
 
 <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -181,45 +226,7 @@ http://brasaoweb.myht.org/
 
 
 
-Blogs
 
-http://regrasdepronunciadaspalavrasitalianas.blogspot.com/
-http://estudandoalinguafrancesa.blogspot.com/
-http://gramaticafrancesaprimeirocurso.blogspot.com/
-http://primeirasnocoesgramaticafrancesa.blogspot.com/
-http://estudandolinguainglesa.blogspot.com/
-http://estudandoalinguaitaliana.blogspot.com/
-http://estudandoalinguaespanhola.blogspot.com/
-http://estudandoalinguaalema.blogspot.com/
-http://estudandoalingua-portuguesa.blogspot.com/
-http://estudandoolatim.blogspot.com/
-http://dicasdelivrosvirtuais.blogspot.com/
-http://comolerbemerapido.blogspot.com/
-http://computerlabinfo.blogspot.com.br/
-
-
-Canais Youtube
-
-Estudo de Línguas e Temas Diversos
-http://www.youtube.com/user/ohse
-
-
-https://www.youtube.com/user/estudandoespanhol
-https://www.youtube.com/user/estudandoportugues
-https://www.youtube.com/user/estudandofrances
-https://www.youtube.com/user/estudandoalemao
-https://www.youtube.com/user/estudolinguainglesa
-https://www.youtube.com/user/estudandoitaliano
-https://www.youtube.com/user/estudandolatim
-https://www.youtube.com/user/dicaslivrosdigitais
-
-Facebook
-
-https://www.facebook.com/profile.php?id=100008995686349
-
-Pinterest
-
-http://br.pinterest.com/estudolinguas/
 
 
 Estudando Latim - Latim Ginasial - Aula 04
