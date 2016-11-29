@@ -38,11 +38,11 @@
 * https://www.youtube.com/user/estudandolatim
 * https://www.youtube.com/user/dicaslivrosdigitais
 
-Facebook
+### Facebook
 
 https://www.facebook.com/profile.php?id=100008995686349
 
-*Pinterest
+### Pinterest
 
 http://br.pinterest.com/estudolinguas/
 
@@ -56,18 +56,13 @@ aula de francês, lição de francês, ensino, aprendizagem, exercício de tradu
 
 http://estudandoalinguafrancesa.blogspot.com/
 
-
-
+### Tags
 
 Umlaut, acento tônico, curso de alemão, curso de alemão para iniciantes, curso de gramática alemã,
 Gramática alemã, vocabulario de alemão, aulas de alemão, primeiro curso de alemão, noções de alemão, 
 estudando alemão, treinamento de pronúncia, gramática, pronúncia, fonética,
 lição de alemão, ensino, aprendizagem, tradução de frases alemão, verbos modais alemão, 
 emprego dos verbos modais alemães,numeros, 
-
-
-
-
 
 Visite o blog: http://estudandoalinguaalema.blogspot.com/
 
@@ -79,20 +74,9 @@ Visite o blog http://estudandoalinguaalema.blogspot.com para acessar o texto int
 
 vielen Dank
 
-
-
-
 http://estudandoalinguaespanhola.blogspot.com.br/
 
-curso de espanhol,gramatica espanhola, espanhol para iniciantes, som das consoantes espanholas, som das vogais, seseo, 
-pronuncia da língua espanhola, 
-
-
-
-
-
-
-
+curso de espanhol,gramatica espanhola, espanhol para iniciantes, som das consoantes espanholas, som das vogais, seseo, pronuncia da língua espanhola, 
 
 curso de inglês, 
 aulas de inglês, 
@@ -118,31 +102,15 @@ verbos frasais,
 
 http://estudandoverbosingleses.blogspot.com.br/
 
-
-
-
 curso de inglês, curso de inglês para iniciantes, curso de gramática inglesa,
-Gramática inglesa, vocabulario de inglês, aulas de inglês, noções de inglês, estudando inglês, treinamento de pronúncia, inglês, gramática, pronúncia, fonética, 
-lição de inglês, ensino, aprendizagem, exercício de tradução de frases inglesas
-
-
+Gramática inglesa, vocabulario de inglês, aulas de inglês, noções de inglês, estudando inglês, treinamento de pronúncia, inglês, gramática, pronúncia, fonética, lição de inglês, ensino, aprendizagem, exercício de tradução de frases inglesas
 
 http://estudandolinguainglesa.blogspot.com/
-
-
-
-
-
-
-
-
-
 
 
 filosofia,antropologia, alma, fim da alma, origem da alma, relação da alma com o corpo,religião, 
 fim do ser humano, morte do ser humano, vida após a morte,agnosticismo, emanação, evolução,
 sobrevivência após a morte do corpo, 
-
 
 ditongo, hiato, ditongos, acentuação gráfica, semivogal, gramática, ditongo oral, ditongo nasal, silaba, sons, vogais, consoantes, 
 formação das palavras, vogais nasais, vogais orais, lingua portuguesa, Primeiras Noções de Gramática da Língua Portuguesa, 
@@ -152,14 +120,9 @@ uso do trema, pronomes oblíquos,
 
 Blog: http://estudandoalingua-portuguesa.blogspot.com.br/
 
-
-
-
 Blog: http://estudandoalinguaitaliana.blogspot.com/
 Site: http://aulaitaliano.myht.org
 Fórum de Discussões: http://aulaitaliano.myht.org/modules/d3forum/index.php?forum_id=5
-
-
 
 curso de italiano, curso de italiano para iniciantes, curso de gramática italiana,
 Gramática italiana, noções de italiano, vocabulario de italiano, aulas de italiano, 
@@ -193,37 +156,18 @@ Uploads Youtube by Estudando Línguas e Temas Diversos
 
 http://gdata.youtube.com/feeds/base/users/ohse/uploads?alt=rss&v=2&orderby=published&client=ytapi-youtube-profile
 
-
-
-
 idioma, langue, sprache, lingua
 
-
-
 -------------------------------------
-
-
-
 
 <div dir="ltr" style="text-align: left;" trbidi="on">
 <div style="text-align: center;">
 <span style="font-size: large;"><span style="background-color: yellow;"><b>Visite<br /><br /><a href="http://aulasingles.myht.org/" target="_blank">Aulasingles.myht.org</a><br /><a href="http://aulaitaliano.myht.org/" target="_blank">Aulaitaliano.myht.org/</a><br /><a href="http://aulasfrances.myht.org/" target="_blank">Aulasfrances.myht.org/</a><br /><a href="http://aulasalemao.myht.org/" target="_blank">Aulasalemao.myht.org/</a><br /><a href="http://livros.myht.org/" target="_blank">Livros.myht.org/</a><br /><a href="http://brasaoweb.myht.org/" target="_blank">Brasaoweb.myht.org/</a></b></span></span></div>
 </div>
 
-
-
-
-
-
 -----------------------
 
-
-
-
-
-
 Estudando Latim - Latim Ginasial - Aula 04
-
 
 
 curso de italiano, curso de italiano para iniciantes, curso de gramática italiana,
@@ -233,15 +177,11 @@ gramática, pronúncia, fonética, aula de italiano, lições de italiano,
 ensino, aprendizagem, exercício de tradução de frases italianas
 
 
-
-
-
 Umlaut, acento tônico, curso de alemão, curso de alemão para iniciantes, curso de gramática alemã,
 Gramática alemã, vocabulario de alemão, aulas de alemão, primeiro curso de alemão, noções de alemão, 
 estudando alemão, treinamento de pronúncia, gramática, pronúncia, fonética,
 lição de alemão, ensino, aprendizagem, tradução de frases alemão, verbos modais alemão, 
 emprego dos verbos modais alemães, 
-
 
 
 curso de inglês, curso de inglês para iniciantes, curso de gramática inglesa,
@@ -258,17 +198,8 @@ aula de francês, lição de francês, exercício de tradução de frases france
 Estudando Francês: Novo Curso de Francês - Aula 
 
 
-
-
-
-
 curso de espanhol,gramatica espanhola, espanhol para iniciantes, som das consoantes espanholas, som das vogais, seseo, 
 pronuncia da língua espanhola, 
-
-
-
-
-
 
 
 Mail
@@ -289,13 +220,9 @@ Estudando Alemão: Curso Elementar de Gramática - aula 04
 <h2>&nbsp;</h2>
 
 
-
-
-
-
-
 <div align="center">  <br /><p><a href="http://www.youtube.com/user/ohse" target="_blank"><img alt="Visite o Canal Estudando L&iacute;nguas e Temas Diversos (Powered Leco) e assista nossas videoaulas" border="0" height="160" src="http://ohse.myht.org/images/indice.jpeg" width="160" / /></a><br /></p></div>
 
+### Emails Grupos
 
 amigos_do_livro@googlegroups.com,
 andreia-dedeana@googlegroups.com,
@@ -328,12 +255,9 @@ professor-solidarios@googlegroups.com
 grupo-livros-didaticos@googlegroups.com
 
 
-
 Pronúncia do TH na língua inglesa
 
 http://regrasdepronunciadaspalavrasinglesas.blogspot.com/
-
-
 
 
 Aulas de Inglês Grátis
