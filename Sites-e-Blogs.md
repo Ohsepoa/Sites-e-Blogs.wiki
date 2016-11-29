@@ -42,16 +42,9 @@ Facebook
 
 https://www.facebook.com/profile.php?id=100008995686349
 
-Pinterest
+*Pinterest
 
 http://br.pinterest.com/estudolinguas/
-
-
-
-
-
-Gramática Francesa - Primeiro Curso: Lição 06
-
 
 Acesse este post para estudar esta aula:
 
